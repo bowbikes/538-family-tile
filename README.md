@@ -7,23 +7,41 @@ Student concept prototype, not tested with users. Not affiliated with or endorse
 **Try it:** https://billwhite.me/538_family_tile/
 
 ## Low-fi redo sketches
-`sketch/` is a rough, sketch-level storyboard for the sprint 3 redo, in seven frames:
+`sketch/` is a rough, sketch-level storyboard for the sprint 3 redo, in seven frames, all shown below. Grey boxes with an X stand in for images, red circles mark what someone taps, and sticky notes give the reasoning or theory behind each screen.
 
-1. **Onboarding:** Mamá joins from a WhatsApp link, sees what's in it for her, then gets one small step right with Valentina's help.
-2. **Family Zone:** a shared space on the TV with photos, videos, reactions, voice notes, drawing, and who's here now.
-3. **Smart picks:** the times the family is usually free together (Sunday 4 PM in Seattle is 7 PM in Bogotá), and shows picked for the group, each with a reason.
-4. **Watch party, planning:** live or later, who's invited, and how to be together. Papá says yes from WhatsApp.
-5. **Watch party, live:** the match with the family in video tiles, plus reactions and drawing, like a video call.
-6. **Nudges to share:** Abuela is invited to share her Sunday cooking after Lea hearted her recipe, Lea sends a show she just finished to only Papá, and Tío gets a match-day invite.
-7. **Nudges to come back:** after five quiet weeks Lea gets Mamá's photo instead of a guilt message, then a two-minute catch-up and a check on her settings.
-
-Grey boxes with an X stand in for images, red circles mark what someone taps, and sticky notes give the reasoning or theory behind each screen.
-
-- **Just look:** the PNGs in [`sketch/frames/`](sketch/frames/) open right here on GitHub.
+- **Just look:** scroll down. Click a frame to open it full size. The PNGs are in [`sketch/frames/`](sketch/frames/).
 - **Click through:** download the repo (Code → Download ZIP) and double-click `sketch/index.html`. It needs no server. Arrow keys, Space or Next move through it, and so does clicking a red-circled button. `index.html?s=N` opens frame N.
 - **Change the wording:** the text is in the `FRAMES` list in `sketch/sketch.js`, the styles in `sketch/sketch.css`. Regenerate the PNGs on Windows with `powershell -ExecutionPolicy Bypass -File sketch\render.ps1`.
 
 The handwriting font is Windows' Ink Free. On a Mac the browser version falls back to Bradley Hand or Chalkboard SE, so it looks a little different there. The PNGs are the same everywhere.
+
+1. **Onboarding:** Mamá joins from a WhatsApp link, sees what's in it for her, then gets one small step right with Valentina's help.
+
+   ![Frame 1, onboarding: Mamá's first two minutes on her phone](sketch/frames/1-onboarding.png)
+
+2. **Family Zone:** a shared space on the TV with photos, videos, reactions, voice notes, drawing, and who's here now.
+
+   ![Frame 2, Family Zone: a virtual third space on the TV](sketch/frames/2-family-zone.png)
+
+3. **Smart picks:** the times the family is usually free together (Sunday 4 PM in Seattle is 7 PM in Bogotá), and shows picked for the group, each with a reason.
+
+   ![Frame 3, smart picks: what to watch and when everyone is free](sketch/frames/3-smart-picks.png)
+
+4. **Watch party, planning:** live or later, who's invited, and how to be together. Papá says yes from WhatsApp.
+
+   ![Frame 4, watch party planning on the TV and Papá's phone](sketch/frames/4-watch-party-plan.png)
+
+5. **Watch party, live:** the match with the family in video tiles, plus reactions and drawing, like a video call.
+
+   ![Frame 5, a live watch party with family video tiles](sketch/frames/5-watch-party-live.png)
+
+6. **Nudges to share:** Abuela is invited to share her Sunday cooking after Lea hearted her recipe, Lea sends a show she just finished to only Papá, and Tío gets a match-day invite.
+
+   ![Frame 6, nudges that help the quieter relatives share](sketch/frames/6-nudges-share.png)
+
+7. **Nudges to come back:** after five quiet weeks Lea gets Mamá's photo instead of a guilt message, then a two-minute catch-up and a check on her settings.
+
+   ![Frame 7, nudges that welcome Lea back after five quiet weeks](sketch/frames/7-nudges-come-back.png)
 
 ## Run it locally
 It's plain static files with no build step and no dependencies. Serve the folder over HTTP, because browsers block self-hosted fonts on `file://` pages:
