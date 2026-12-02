@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Family Zone Sketches</title>
+<meta name="description" content="Low-fidelity sketch storyboard for the sprint 3 redo: onboarding, Family Zone, smart picks, watch parties and nudges. Student concept, not affiliated with Apple; all people and shows are fictional.">
+<meta name="robots" content="noindex">
+<link rel="stylesheet" href="sketch.css?v=1">
+</head>
+<body>
+<!-- One shared wobble filter gives every border a hand-drawn edge. -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <filter id="wob" x="-5%" y="-5%" width="110%" height="110%">
+    <feTurbulence type="fractalNoise" baseFrequency="0.035" numOctaves="2" seed="4" result="n"/>
+    <feDisplacementMap in="SourceGraphic" in2="n" scale="3.5" xChannelSelector="R" yChannelSelector="G"/>
+  </filter>
+</svg>
+<div class="wrap" id="wrap"><div class="stage" id="stage"></div></div>
+<nav class="controls">
+  <button id="prev">← Back</button>
+  <div class="dots" id="dots"></div>
+  <button id="next">Next →</button>
+</nav>
+<script src="sketch.js?v=1"></script>
+</body>
+</html>

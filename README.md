@@ -6,6 +6,25 @@ Student concept prototype, not tested with users. Not affiliated with or endorse
 
 **Try it:** https://billwhite.me/538_family_tile/
 
+## Low-fi redo sketches
+`sketch/` is a rough, sketch-level storyboard for the sprint 3 redo, in seven frames:
+
+1. **Onboarding:** Mamá joins from a WhatsApp link, sees what's in it for her, then gets one small step right with Valentina's help.
+2. **Family Zone:** a shared space on the TV with photos, videos, reactions, voice notes, drawing, and who's here now.
+3. **Smart picks:** the times the family is usually free together (Sunday 4 PM in Seattle is 7 PM in Bogotá), and shows picked for the group, each with a reason.
+4. **Watch party, planning:** live or later, who's invited, and how to be together. Papá says yes from WhatsApp.
+5. **Watch party, live:** the match with the family in video tiles, plus reactions and drawing, like a video call.
+6. **Nudges to share:** Abuela is invited to share her Sunday cooking after Lea hearted her recipe, Lea sends a show she just finished to only Papá, and Tío gets a match-day invite.
+7. **Nudges to come back:** after five quiet weeks Lea gets Mamá's photo instead of a guilt message, then a two-minute catch-up and a check on her settings.
+
+Grey boxes with an X stand in for images, red circles mark what someone taps, and sticky notes give the reasoning or theory behind each screen.
+
+- **Just look:** the PNGs in [`sketch/frames/`](sketch/frames/) open right here on GitHub.
+- **Click through:** download the repo (Code → Download ZIP) and double-click `sketch/index.html`. It needs no server. Arrow keys, Space or Next move through it, and so does clicking a red-circled button. `index.html?s=N` opens frame N.
+- **Change the wording:** the text is in the `FRAMES` list in `sketch/sketch.js`, the styles in `sketch/sketch.css`. Regenerate the PNGs on Windows with `powershell -ExecutionPolicy Bypass -File sketch\render.ps1`.
+
+The handwriting font is Windows' Ink Free. On a Mac the browser version falls back to Bradley Hand or Chalkboard SE, so it looks a little different there. The PNGs are the same everywhere.
+
 ## Run it locally
 It's plain static files with no build step and no dependencies. Serve the folder over HTTP, because browsers block self-hosted fonts on `file://` pages:
 
@@ -48,6 +67,7 @@ It loads each step with `?shot`, which hides the page shell.
 - `style.css`: page shell plus the tvOS-like tokens (glass, labels, capsule buttons, focus lift).
 - `fonts/`: Inter, self-hosted under the SIL Open Font License (`OFL-Inter.txt`).
 - `serve.mjs`: a dependency-free local server.
+- `sketch/`: the low-fi redo storyboard, described above.
 
 The page makes no outside requests: the font is self-hosted and all art is drawn in code.
 
@@ -55,4 +75,4 @@ The page makes no outside requests: the font is self-hosted and all art is drawn
 Concept by Bill and his sprint group. Built with Claude Code (Anthropic), which wrote the code and drew the illustrations. The persona and scenario came from the course. The method is the Behavior Change Design Sprint guide by Lucas Colusso, Gary Hsieh and Donghoon Shin.
 
 ## Live copy
-The billwhite.me copy is `public/538_family_tile/` in the site repo. It's unlisted (noindex) and leaves out `frames/`, `render.ps1`, `serve.mjs` and this README. To update it, copy the changed files over and bump every `?v=N` in `index.html`, because Cloudflare caches assets for 4 hours.
+The billwhite.me copy is `public/538_family_tile/` in the site repo. It's unlisted (noindex) and leaves out `frames/`, `render.ps1`, `serve.mjs`, `sketch/` and this README. To update it, copy the changed files over and bump every `?v=N` in `index.html`, because Cloudflare caches assets for 4 hours.
