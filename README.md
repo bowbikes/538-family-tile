@@ -4,7 +4,7 @@ An interactive tvOS-style storyboard from a behavior change design sprint. The c
 
 Student concept prototype, not tested with users. Not affiliated with or endorsed by Apple. All people, shows and messages are fictional.
 
-**Try it:** https://billwhite.me/538_family_tile/
+**Try it:** download the repo and [run it on your computer](#run-it-locally).
 
 ## Low-fi redo sketches
 `sketch/` is a rough, sketch-level storyboard for the sprint 3 redo, in seven frames, all shown below. Grey boxes with an X stand in for images, red circles mark what someone taps, and sticky notes give the reasoning or theory behind each screen.
@@ -91,6 +91,3 @@ The page makes no outside requests: the font is self-hosted and all art is drawn
 
 ## Credits
 Concept by Bill and his sprint group. Built with Claude Code (Anthropic), which wrote the code and drew the illustrations. The persona and scenario came from the course. The method is the Behavior Change Design Sprint guide by Lucas Colusso, Gary Hsieh and Donghoon Shin.
-
-## Live copy
-The billwhite.me copy is `public/538_family_tile/` in the site repo. It's unlisted (noindex) and leaves out `frames/`, `render.ps1`, `serve.mjs`, `sketch/` and this README. To update it, copy the changed files over and bump every `?v=N` in `index.html`, because Cloudflare caches assets for 4 hours.
